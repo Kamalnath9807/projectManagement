@@ -4,7 +4,7 @@
   "description": "project management",
   "main": "server.js",
   "scripts": {
-    "start": "node src/project/server.js",
+    "start": "node init && node src/project/server.js",
     "server": "nodemon src/project/server.js"
   },
   "author": "kamal",
